@@ -1,0 +1,40 @@
+# Python 캐시 및 가상환경
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# 민감 정보 (비밀번호, 인증키, 환경변수, Streamlit Secrets)
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*secret*.json
+*credentials*.json
+
+# 실제 업무 데이터 및 개인정보 (DB, 첨부사진, 서명, 생성된 PDF, 엑셀)
+data/*
+!data/.gitkeep
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+uploads/*
+!uploads/.gitkeep
+pdfs/*
+!pdfs/.gitkeep
+*.pdf
+*.xlsx
+*.xls
+*.csv
+
+# OS 및 에디터 임시 파일
+.DS_Store
+Thumbs.db
+*.log

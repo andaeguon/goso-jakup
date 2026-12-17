@@ -1,0 +1,35 @@
+{
+  "notice": "아래 항목은 참고용 기본안입니다. 법정 기준·제조사 매뉴얼은 관리자가 검토 후 수정하세요.",
+  "common": [
+    {"id": "c01", "label": "장비 외관 및 작동상태 이상 유무", "critical": true},
+    {"id": "c02", "label": "비상정지장치 정상 작동 여부", "critical": true},
+    {"id": "c03", "label": "비상하강장치 정상 작동 여부", "critical": true},
+    {"id": "c04", "label": "작업대 안전난간 및 출입문 상태", "critical": true},
+    {"id": "c05", "label": "정격하중 초과 여부", "critical": true},
+    {"id": "c06", "label": "작업장 지반 및 바닥상태", "critical": true},
+    {"id": "c07", "label": "작업반경 내 장애물 확인", "critical": false},
+    {"id": "c08", "label": "작업구역 출입통제 여부", "critical": true},
+    {"id": "c09", "label": "안전모 및 안전화 착용 여부", "critical": true},
+    {"id": "c10", "label": "장비별 기준에 따른 안전대 착용 및 체결 여부", "critical": true},
+    {"id": "c11", "label": "작업 전 안전교육 실시 여부", "critical": true},
+    {"id": "c12", "label": "기상상태 및 제조사 작업제한 기준 확인", "critical": true}
+  ],
+  "by_equipment": {
+    "차량탑재형 고소작업대": [
+      {"id": "v01", "label": "아웃트리거 설치 및 지지상태", "critical": true},
+      {"id": "v02", "label": "받침판 설치상태", "critical": true},
+      {"id": "v03", "label": "차량 주차브레이크 및 고임목 설치상태", "critical": true}
+    ],
+    "시저형 고소작업대": [
+      {"id": "s01", "label": "상승 및 하강 작동상태", "critical": true},
+      {"id": "s02", "label": "경사 및 과부하 관련 안전장치 상태", "critical": true},
+      {"id": "s03", "label": "장비에 적용된 협착방지장치 상태", "critical": false}
+    ],
+    "붐형 고소작업대": [
+      {"id": "b01", "label": "붐 작동상태", "critical": true},
+      {"id": "b02", "label": "작업반경 내 장애물 확인", "critical": false},
+      {"id": "b03", "label": "작업대 지정 체결점 상태", "critical": true}
+    ],
+    "기타": []
+  }
+}

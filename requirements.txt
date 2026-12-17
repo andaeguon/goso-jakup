@@ -1,0 +1,8 @@
+# 고소작업차량 작업계획서 Streamlit 웹앱 필수 라이브러리
+streamlit>=1.32.0
+streamlit-drawable-canvas>=0.9.3
+reportlab>=4.0.0
+Pillow>=10.0.0
+openpyxl>=3.1.0
+pandas>=2.0.0
+numpy>=1.26.0
